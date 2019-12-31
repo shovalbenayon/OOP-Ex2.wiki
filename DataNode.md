@@ -1,4 +1,6 @@
-The Class Data Node is represent a Dot on the graph. the class have the Following fields:
+The Class Data Node is represent a Dot on the graph.The class implements the interface node_data.
+
+ the class have the Following fields:
 
 `private int Key;` - node id
 

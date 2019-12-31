@@ -2,15 +2,15 @@ This class represent an Edge that connects 2 DataNodes. The class implements the
 
 this class have the following fields:
 
-`private int Source;` - the id of the source node
+* `private int Source;` - the id of the source node
 
-`private int Destination;`- the id of the destination node
+* `private int Destination;`- the id of the destination node
 
-`private double Weight;` - the weight of the edge
+* `private double Weight;` - the weight of the edge
 
-`private String Info;` - info string
+* `private String Info;` - info string
 
-`private int Tag;` - tag of the edge
+* `private int Tag;` - tag of the edge
 
 The class have constructors and Getters & Setters.
 

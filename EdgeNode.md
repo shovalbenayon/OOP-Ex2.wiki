@@ -12,6 +12,8 @@ this class have the following fields:
 
 `private int Tag;` - tag of the edge
 
+The class have constructors and Getters & Setters.
+
 ### Example of Edge Node:
 
 `edge_data ed = new EdgeNode(int source , int dest , double weight, String info , int tag);`

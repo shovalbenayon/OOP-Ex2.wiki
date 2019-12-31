@@ -2,39 +2,39 @@ This class represent a weighted graph. the class implements the interface graph.
 
 ### The class have the following fields:
 
-`private HashMap<Integer , node_data> Nodes_Map = new HashMap<>();` - saving the Nodes of the graph
+* `private HashMap<Integer , node_data> Nodes_Map = new HashMap<>();` - saving the Nodes of the graph
 
-`private HashMap<Integer , HashMap<Integer , edge_data>> Edges_Map = new HashMap<>();` - saving the Edges of the graph the edges is saving by the id of the source nodes and in the values is the list of the neighbors of the source id node.
+* `private HashMap<Integer , HashMap<Integer , edge_data>> Edges_Map = new HashMap<>();` - saving the Edges of the graph the edges is saving by the id of the source nodes and in the values is the list of the neighbors of the source id node.
 
-`private int NM_size;` - size of the nodes
+* `private int NM_size;` - size of the nodes
 
-`private int EM_size;` - size of the edges
+* `private int EM_size;` - size of the edges
 
-`private int MC;` - saving the number of changes in the graph
+* `private int MC;` - saving the number of changes in the graph
 
 ### the class have the following methods:
 
-`public node_data getNode(int key)` 
+* `public node_data getNode(int key)` 
 
-`public edge_data getEdge(int src, int dest)`
+* `public edge_data getEdge(int src, int dest)`
 
-`public void addNode(node_data n) ` - add node to the graph
+* `public void addNode(node_data n) ` - add node to the graph
 
-`public void connect(int src, int dest, double w)` - connect between 2 nodes , crate an edge
+* `public void connect(int src, int dest, double w)` - connect between 2 nodes , crate an edge
 
-`public Collection<node_data> getV()` - get the collection of the Data nodes
+* `public Collection<node_data> getV()` - get the collection of the Data nodes
 
-`public Collection<edge_data> getE(int node_id)` - get the collection of the neighbors of source node id.
+* `public Collection<edge_data> getE(int node_id)` - get the collection of the neighbors of source node id.
 
-`public node_data removeNode(int key)` - remove node and remove the edges that connected to the node
+* `public node_data removeNode(int key)` - remove node and remove the edges that connected to the node
 
-`public edge_data removeEdge(int src, int dest)` - remove edge between src and dest
+* `public edge_data removeEdge(int src, int dest)` - remove edge between src and dest
 
-`public int nodeSize()`
+* `public int nodeSize()`
 
-`public int edgeSize()`
+* `public int edgeSize()`
 
-`public int getMC()`
+* `public int getMC()`
 
 ### Example of DGraph:
 `DGraph dg = new DGraph();`

@@ -34,7 +34,8 @@ This class represent a weighted graph that the user can use a few algorithms. th
 * in the function "shortestPathDist(int src, int dest)" if the user will entered for both integer the same key the function will return 0.
 * in the function "shortestPathDist(int src, int dest)" if the user will entered 2 nodes that aren't connected the function will return infinity.
 * in the function "shortestPath(int src, int dest)" if the user will entered for both integer the same key the function will return the node himself.
-* in the function "shortestPath(int src, int dest)" if the user will entered 2 nodes that aren't connected the function will throws exception.
+* in the function "shortestPath(int src, int dest)" if the user will entered 2 nodes that aren't connected the function will throws Null Pointer exception.
+* As the function TSP use the Function shortestPath , if the user will enter 2 nodes that aren't connected the function will throws Null Pointer exception.
  
 ### Example of DGraph:
 
